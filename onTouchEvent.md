@@ -1,6 +1,6 @@
 # Android onTouchEvent
 
-필수체크 영상 : 
+Required video you should watch! : 
 https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
 
 ## How Android Handles Touches
