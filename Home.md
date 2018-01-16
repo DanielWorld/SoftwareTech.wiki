@@ -2,3 +2,4 @@ Welcome to the SoftwareTech wiki!
 
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Android">Android</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Algorithm">Algorithm</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Java">Java</a>
