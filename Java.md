@@ -1,1 +1,1 @@
-Java
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/JVM-structure">JVM structure</a>
