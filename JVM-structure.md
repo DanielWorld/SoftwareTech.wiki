@@ -1,1 +1,1 @@
-참고자료 : <a href="http://hoonmaro.tistory.com/19" blank="">hey</a>
+참고자료 : <a href="http://hoonmaro.tistory.com/19" target="">hey</a>
