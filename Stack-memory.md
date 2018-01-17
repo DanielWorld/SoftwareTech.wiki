@@ -1,0 +1,1 @@
+필수 체크 영상 : https://www.youtube.com/watch?v=UcPuWY0wn3w
