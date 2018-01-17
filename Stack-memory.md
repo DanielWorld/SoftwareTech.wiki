@@ -1,1 +1,1 @@
-필수 체크 영상 : https://www.youtube.com/watch?v=UcPuWY0wn3w
+참고자료 : https://www.youtube.com/watch?v=UcPuWY0wn3w
