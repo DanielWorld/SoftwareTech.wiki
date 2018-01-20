@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
   * Sends event to listener first, if exists
     * <a href="https://developer.android.com/reference/android/view/View.OnTouchListener.html#onTouch(android.view.View, android.view.MotionEvent)">View.OnTouchListener.onTouch()</a>
    * If not consumed, processes touch itself
-    * <a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent()</a>
+     * <a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent()</a>
 
 ## How a ViewGroup's simple dispatchTouch looks like?
 ```java
