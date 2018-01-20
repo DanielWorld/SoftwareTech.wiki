@@ -1,7 +1,7 @@
 # Android onTouchEvent
 
-Required video you should watch! : 
-https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
+Required video you should watch! : https://www.youtube.com/watch?v=SYoN-OvdZ3M <br />
+(Android onTouchEvent Part 1)
 
 [[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_1.jpg|alt=pointers]]
 
