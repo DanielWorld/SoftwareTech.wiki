@@ -49,5 +49,5 @@ public boolean dispatchTouchEvent(MotionEvent ev) {
     }
 }
 ```
-[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_6.jpg]]
 [[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_5.jpg]]
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_6.jpg]]
