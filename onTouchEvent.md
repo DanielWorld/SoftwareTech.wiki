@@ -17,3 +17,17 @@ https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
   * Number of pointers (fingers)
   * Event time
 * A 'gesture' is defined as begining with ACTION_DOWN and ending with ACTION_UP
+
+***
+
+* <a href="https://developer.android.com/reference/android/app/Activity.html#dispatchTouchEvent(android.view.MotionEvent)">Activity.dispatchTouchEvent()</a>
+  * Always first to be called
+  * Sends event to root view attached to Window
+  * <a href="https://developer.android.com/reference/android/app/Activity.html#dispatchTouchEvent(android.view.MotionEvent)">onTouchEvent()</a>
+    * Called if no views consume the event
+    * Always last to be called
+* <a href="https://developer.android.com/reference/android/view/View.html#dispatchTouchEvent(android.view.MotionEvent)">View.dispatchTouchEvent()</a>
+  * Sends event to listener first, if exists
+    * <a href="https://developer.android.com/reference/android/view/View.OnTouchListener.html#onTouch(android.view.View, android.view.MotionEvent)">View.OnTouchListener.onTouch()</a>
+   * If not consumed, processes touch itself
+    * <a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent()</a>
