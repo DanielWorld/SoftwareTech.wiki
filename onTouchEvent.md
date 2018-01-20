@@ -31,3 +31,16 @@ https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
     * <a href="https://developer.android.com/reference/android/view/View.OnTouchListener.html#onTouch(android.view.View, android.view.MotionEvent)">View.OnTouchListener.onTouch()</a>
    * If not consumed, processes touch itself
     * <a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent()</a>
+
+## How a ViewGroup's simple dispatchTouch looks like?
+```java
+public boolean dispatchTouchEvent(MotionEvent ev) {
+    if (!onInterceptTouchEvent()) {
+        for (int i = children.size(); i >= 0; i--){
+            if (children.get(i).dispatchTouchEvent(ev))
+                return true;
+        }
+        return super.dispatchTouchEvent(ev);
+    }
+}
+```
