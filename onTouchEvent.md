@@ -3,6 +3,8 @@
 Required video you should watch! : 
 https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
 
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_1.jpg|alt=pointers]]
+
 ## How Android Handles Touches
 * Each user touch event is wrapped up as MotionEvent
 * Describe user's current action
@@ -18,6 +20,7 @@ https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
   * Event time
 * A 'gesture' is defined as begining with ACTION_DOWN and ending with ACTION_UP
 
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_2.jpg]]
 ***
 
 * <a href="https://developer.android.com/reference/android/app/Activity.html#dispatchTouchEvent(android.view.MotionEvent)">Activity.dispatchTouchEvent()</a>
@@ -32,6 +35,8 @@ https://www.youtube.com/watch?v=SYoN-OvdZ3M (Android onTouchEvent Part 1)
    * If not consumed, processes touch itself
      * <a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent()</a>
 
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_3.jpg]]
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_4.jpg]]
 ## How a ViewGroup's simple dispatchTouch looks like?
 ```java
 public boolean dispatchTouchEvent(MotionEvent ev) {
@@ -44,3 +49,5 @@ public boolean dispatchTouchEvent(MotionEvent ev) {
     }
 }
 ```
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_6.jpg]]
+[[https://github.com/DanielWorld/SoftwareTech/blob/master/Home/Android/onTouchEvent/onTouchEvent_5.jpg]]
