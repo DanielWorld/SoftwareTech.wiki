@@ -1,1 +1,1 @@
-기본문서 : https://developer.android.com/guide/components/bound-services.html?hl=ko
+반드시 읽어야 할 문서 : https://developer.android.com/guide/components/bound-services.html?hl=ko
