@@ -12,4 +12,4 @@ Part 7. <a href="https://www.youtube.com/watch?v=spDb2pUKs7Q">Hunting for memory
 
 참고자료: 
 
-Part4 중. <a href="http://blog.ggaman.com/918">String 에 값을 선언하는 것(= "str";)과 new String("str") 의 차이 및 String.intern() 의 역할 </a>
+Part4 중. <a href="https://github.com/DanielWorld/SoftwareTech/wiki/String.intern()">String 에 값을 선언하는 것(= "str";)과 new String("str") 의 차이 및 String.intern() 의 역할 </a>
