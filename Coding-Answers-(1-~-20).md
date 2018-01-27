@@ -3,10 +3,10 @@
 ```java
 // 피보나치 수는 0과 1로 시작하며, 다음 피보나치 수는 바로 앞의 두 피보나치 수의 합이 된다. 
 int fibonacci(int n) {
-  if (n <= 1)
-    return n;
-  else
-    return fibonacci(n-1) + fibonacci(n-2);
+   if (n <= 1)
+      return n;
+   else
+      return fibonacci(n-1) + fibonacci(n-2);
 }
 ```
 기존의 피보나치 수열 방식대로 구할경우 시간복잡도 O(N^N) 이라는 엄청나게 비효율적인 알고리즘이 되지만, <br />
@@ -16,16 +16,15 @@ int fibonacci(int n) {
 ```java
 Map<Integer, Integer> value = new HashMap();
 int fibonacci(int n) {
-  int start = 0;
-  while (start < n) {
-    if (start <= 1) {
-       value.put(start, start);
-    } else {
-       value.put(start, value.get(start-1) + value.get(start-2));
-    }
-    start++;
-  }
-return value.get(start);
-  
+   int start = 0;
+   while (start < n) {
+      if (start <= 1) {
+         value.put(start, start);
+      } else {
+         value.put(start, value.get(start-1) + value.get(start-2));
+      }
+      start++;
+   }
+   return value.get(start);
 }
 ```
