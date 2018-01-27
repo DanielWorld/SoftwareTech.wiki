@@ -7,3 +7,9 @@ Part 4. <a href="https://www.youtube.com/watch?v=CdAmS9H93q4">Garbage Collection
 Part 5. <a href="https://www.youtube.com/watch?v=XrNgF2sbhGQ">Generational Garbage Collection</a> <br />
 Part 6. <a href="https://www.youtube.com/watch?v=jf7sObsLCJA">Tuning the Virtual Machine</a> <br />
 Part 7. <a href="https://www.youtube.com/watch?v=spDb2pUKs7Q">Hunting for memory leaks</a>
+
+***
+
+참고자료: 
+
+Part4 중. <a href="http://blog.ggaman.com/918">String 에 값을 선언하는 것(= "str";)과 new String("str") 의 차이 및 String.intern() 의 역할 </a>
