@@ -28,3 +28,4 @@ int fibonacci(int n) {
    return value.get(start);
 }
 ```
+HashMap 은 배열을 사용해 인덱스를 접근하므로 시간복잡도는 O(1)로 아주 빠르다. 
