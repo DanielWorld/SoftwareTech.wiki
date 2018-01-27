@@ -16,24 +16,27 @@ int fibonacci(int n) {
 이럴 때 <a href="https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A0%81_%EA%B3%84%ED%9A%8D%EB%B2%95">dynamic programming(동적 계획법)</a> 을 이용하면 <br />
 
 ```java
-public long fibonacci(int num) {
-    Map<Long, Integer> values = new HashMap<>();
-    if (num <= 0) return 0;
+public long fibonacci(int N) {
+    // 처음에 미리 해당 공간 만큼 메모리 확보
+    long[] values = new long[N + 1];
+
+    if (N <= 1) return N;
+
     int index = 0;
 
-    while (index <= num) {
+    // 0 부터 N 만큼 linear 하게 순회하므로 시간복잡도는 O(N)
+    while (index <= N) {
         if (index <= 1) {
-            values.put(index, (long) index);
+            values[index] = index;
         }
         else {
-            values.put(index, values.get(index-1) + values.get(index-2));
+            values[index] = values[index - 1] + values[index - 2];
         }
         index++;
     }
 
-    // 맨 마지막에 index++ 를 해줬으므로..
-    return values.get(index - 1);
+    // 결국 원하는 값은 index 가 N 일 때 이므로..
+    return values[N];   // 배열에서 get 시 걸리는 시간복잡도는 O(1)
 }
 ```
-HashMap 은 배열을 사용해 인덱스를 접근하므로 get(key) 에 대한 시간복잡도는 **O(1)** 로 아주 빠르다. <a href="http://d2.naver.com/helloworld/831311">(관련자료 보기)</a> <br /><br />
-주어진 N 만큼 linear 로 검색하며 (시간복잡도 **O(N)**), 해당 결과값을 Map 에 저장하여 
+결국 O(N) 만큼의 공간을 점유하지만, 수행시간은 O(N) + O(1) = O(N) 으로 정의되어 최적의 성능을 보여준다.
