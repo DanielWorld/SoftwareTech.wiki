@@ -1,1 +1,1 @@
-캡슐화, 기타 등등 요약할 것, Singleton pattern, builder pattern
+캡슐화, 기타 등등 요약할 것, Singleton pattern, builder pattern, MVP 패턴, MVVM 패턴
