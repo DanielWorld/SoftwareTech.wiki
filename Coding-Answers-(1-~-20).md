@@ -14,7 +14,7 @@ int fibonacci(int n) {
 이럴 때 <a href="https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A0%81_%EA%B3%84%ED%9A%8D%EB%B2%95">dynamic programming(동적 계획법)</a> 을 이용하면 <br />
 
 ```java
-Map<Integer, Integer> value = new HashMap();
+Map<Integer, Integer> value = new HashMap<>();
 int fibonacci(int n) {
    int start = 0;
    while (start < n) {
