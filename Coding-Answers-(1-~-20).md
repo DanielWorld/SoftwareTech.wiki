@@ -43,29 +43,25 @@ public long fibonacci(int N) {
 결국 O(N) 만큼의 공간을 점유하지만 (RAM 사용량), 수행시간은 O(N) + O(1) = O(N) 으로 정의되어 최적의 성능을 보여준다. (CPU 사용량) 
 <br />
 <br />
-RAM 도 부족해! 라고 한다면...
+하지만 RAM 도 부족해! 라고 한다면...
 
 ```java
 public long fibonacci(int N) {
-    long sum;
-    int prev1, prev2;
-
     if (N <= 1) return N;
 
-    int index = 0;
+    long sum = 1;
+    long prev1 = 0, prev2 = 1;
 
-    // 0 부터 N 만큼 linear 하게 순회하므로 시간복잡도는 O(N)
+    int index = 2;
+
     while (index <= N) {
-        if (index <= 1) {
-            values[index] = index;
-        }
-        else {
-            values[index] = values[index - 1] + values[index - 2];
-        }
+        sum = prev1 + prev2;
+        prev1 = prev2;
+        prev2 = sum;
+
         index++;
     }
 
-    // 결국 원하는 값은 index 가 N 일 때 이므로..
-    return values[N];   // 배열에서 get 시 걸리는 시간복잡도는 O(1)
+    return sum;
 }
 ```
