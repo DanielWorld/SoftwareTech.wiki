@@ -1,1 +1,1 @@
-* 참고 : https://docs.oracle.com/javase/tutorial/java/nutsandbolts/variables.html
+* 반드시 정독할 것 : https://docs.oracle.com/javase/tutorial/java/nutsandbolts/variables.html
