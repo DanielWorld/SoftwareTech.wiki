@@ -3,3 +3,4 @@
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Regular-Expression">Regular Expression</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Variables">Variables</a>
 * <a href="http://wiki.sys4u.co.kr/pages/viewpage.action?pageId=7767033">HashMap 의 동작방법</a>
+* <a href="https://nesoy.github.io/articles/2018-04/Java-Serialize">Java의 직렬화(Serialize)란?</a>
