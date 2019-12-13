@@ -7,9 +7,15 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/guide/components/bound-services.html?hl=ko">bind service</a>
 ### Thread
 * <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler</a>
+### Canvas
+* <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
+* <a href="https://github.com/suragch/AndroidFontMetrics">Android's font metrics git project</a>
+* <a href="https://simsimjae.tistory.com/269">Canvas.save() & Canvas.restore()</a>
+### Test tool
+* <a href="https://raygun.com/blog/android-testing-with-junit-mockito-and-robolectric/">Mockito vs robolectric</a>
 
 # Regular Expression
-*<a href="https://github.com/DanielWorld/SoftwareTech/wiki/Regular-Expression">Regular Expression</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Regular-Expression">Regular Expression</a>
 
 # Design Pattern
 * <a href="https://academy.realm.io/kr/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android/">MVC-MVP-MVVM on Android</a>
@@ -18,5 +24,6 @@ Welcome to the SoftwareTech wiki!
 
 # Network
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/RESTful-API">RESTful API</a>
+* <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
