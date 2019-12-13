@@ -1,12 +1,17 @@
 Welcome to the SoftwareTech wiki!
 
 # Android
+
 ### Touch
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/onTouchEvent">onTouchEvent</a>
+
 ### Service
 * <a href="https://developer.android.com/guide/components/bound-services.html?hl=ko">bind service</a>
+
 ### Thread
 * <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler</a>
+* <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
+
 ### Canvas
 * <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
 * <a href="https://github.com/suragch/AndroidFontMetrics">Android's font metrics git project</a>
