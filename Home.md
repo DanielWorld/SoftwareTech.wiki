@@ -11,6 +11,7 @@ Welcome to the SoftwareTech wiki!
 ### Thread
 * <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler</a>
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
+* <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
 
 ### Canvas
 * <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
