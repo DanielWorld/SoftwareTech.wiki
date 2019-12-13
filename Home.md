@@ -31,5 +31,6 @@ Welcome to the SoftwareTech wiki!
 # Network
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/RESTful-API">RESTful API</a>
 * <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
+* Upload & Download a large file in chunks size
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
