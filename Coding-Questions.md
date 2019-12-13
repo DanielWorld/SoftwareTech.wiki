@@ -1,1 +1,0 @@
-* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Coding-Questions-(1-~-20)">Coding Questions (1 ~ 20)</a>
