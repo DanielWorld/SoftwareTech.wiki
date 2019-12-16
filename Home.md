@@ -13,6 +13,9 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
 
+### Lock
+* <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
+
 ### Canvas
 * <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
 * <a href="https://github.com/suragch/AndroidFontMetrics">Android's font metrics git project</a>
