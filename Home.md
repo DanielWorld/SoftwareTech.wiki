@@ -47,7 +47,7 @@ Welcome to the SoftwareTech wiki!
 ***
 
 # Network
-* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/RESTful-API">RESTful API</a>
+* <a href="http://meetup.toast.com/posts/92">RESTful API</a>
 * <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
 * <a href="https://jongmin92.github.io/2018/01/31/Programming/android-customize-network-timeouts/">Connect Timeout vs Read Timeout vs Write Timeout in Retrofit 2.0</a>
 * <a href="https://brownbears.tistory.com/450">GraphQL</a>
