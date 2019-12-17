@@ -23,13 +23,22 @@ Welcome to the SoftwareTech wiki!
 ### Test tool
 * <a href="https://raygun.com/blog/android-testing-with-junit-mockito-and-robolectric/">Mockito vs robolectric</a>
 
+### Profile your app
+* <a href="https://developer.android.com/studio/profile/memory-profiler">Memory profiler</a>
+
+***
+
 # Regular Expression
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Regular-Expression">Regular Expression</a>
+
+***
 
 # Design Pattern
 * <a href="https://academy.realm.io/kr/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android/">MVC-MVP-MVVM on Android</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern">Builder Pattern</a>
 * Singleton pattern, builder pattern, MVP 패턴, MVVM 패턴
+
+***
 
 # Network
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/RESTful-API">RESTful API</a>
