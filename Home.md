@@ -1,5 +1,7 @@
 Welcome to the SoftwareTech wiki!
 
+***
+
 # Android
 
 ### Touch
@@ -47,6 +49,7 @@ Welcome to the SoftwareTech wiki!
 # Network
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/RESTful-API">RESTful API</a>
 * <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
+* <a href="https://jongmin92.github.io/2018/01/31/Programming/android-customize-network-timeouts/">Connect Timeout vs Read Timeout vs Write Timeout in Retrofit 2.0</a>
 * Upload & Download a large file in chunks size
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
