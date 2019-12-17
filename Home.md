@@ -16,6 +16,9 @@ Welcome to the SoftwareTech wiki!
 ### Lock
 * <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
 
+### GC
+* <a href="https://www.baeldung.com/java-finalize">Finalizer</a>
+
 ### Canvas
 * <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
 * <a href="https://github.com/suragch/AndroidFontMetrics">Android's font metrics git project</a>
