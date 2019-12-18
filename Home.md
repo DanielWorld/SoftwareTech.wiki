@@ -47,7 +47,7 @@ Welcome to the SoftwareTech wiki!
 ***
 
 # Version Control
-* <a href="https://jupiny.com/2018/05/07/git-rebase-i-option/">Git rebase options</a>
+* <a href="https://jupiny.com/2018/05/07/git-rebase-i-option/">Git rebase options</a> and <a href="https://stackoverflow.com/questions/2563632/how-can-i-merge-two-commits-into-one-if-i-already-started-rebase">Example</a>
 
 ***
 
