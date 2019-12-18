@@ -46,6 +46,11 @@ Welcome to the SoftwareTech wiki!
 
 ***
 
+# Version Control
+* <a href="https://jupiny.com/2018/05/07/git-rebase-i-option/">Git rebase options</a>
+
+***
+
 # Network
 * <a href="http://meetup.toast.com/posts/92">RESTful API</a>
 * <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
