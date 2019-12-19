@@ -15,6 +15,9 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
 
+### Audio input
+* <a href="https://developer.android.com/guide/topics/media/sharing-audio-input">Sharing audio input</a>
+
 ### Broadcast
 * <a href="https://developer.android.com/guide/components/broadcasts">Broadcast overview</a>
 
