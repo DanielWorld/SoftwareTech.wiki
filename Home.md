@@ -8,7 +8,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/onTouchEvent">onTouchEvent</a>
 
 ### Service
-* <a href="https://developer.android.com/guide/components/bound-services.html?hl=ko">bind service</a>
+* <a href="https://developer.android.com/guide/components/bound-services.html?hl=en">bind service</a>
 
 ### Thread
 * <a href="https://developer.android.com/reference/java/lang/Thread">Thread overview</a>
