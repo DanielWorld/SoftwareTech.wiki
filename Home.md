@@ -11,6 +11,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/guide/components/bound-services.html?hl=ko">bind service</a>
 
 ### Thread
+* <a href="https://developer.android.com/reference/java/lang/Thread">Thread overview</a>
 * <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler</a>
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
