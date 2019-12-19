@@ -15,6 +15,9 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
 
+### Broadcast
+* <a href="https://developer.android.com/guide/components/broadcasts">Broadcast overview</a>
+
 ### Lock
 * <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
 
