@@ -32,7 +32,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/studio/profile/memory-profiler">Memory profiler</a>
 * <a href="https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101?hl=en">Memory Terminology</a>
 * <a href="https://developer.android.com/reference/android/os/StrictMode.html">StrictMode reference</a> and <a href="https://brunch.co.kr/@oemilk/105">StrickMode guide</a>
-* <a href="https://victor8481.tistory.com/281">How to analyze ANR log</a>
+* <a href="https://victor8481.tistory.com/281">How to analyze ANR log</a> and <a href="https://developer.android.com/topic/performance/vitals/anr">Part2</a>
 
 ***
 
