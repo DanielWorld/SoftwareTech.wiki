@@ -31,6 +31,7 @@ Welcome to the SoftwareTech wiki!
 ### Profile your app
 * <a href="https://developer.android.com/studio/profile/memory-profiler">Memory profiler</a>
 * <a href="https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101?hl=en">Memory Terminology</a>
+* <a href="https://developer.android.com/reference/android/os/StrictMode.html">StrictMode</a>
 
 ***
 
