@@ -18,6 +18,7 @@ Welcome to the SoftwareTech wiki!
 
 ### Audio input
 * <a href="https://developer.android.com/guide/topics/media/sharing-audio-input">Sharing audio input</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/AudioManager.MODE_IN_COMMUNICATION-can't-be-reset%3F">AudioManager.MODE_IN_COMMUNICATION can't be reset by other app?</a>
 
 ### Broadcast
 * <a href="https://developer.android.com/guide/components/broadcasts">Broadcast overview</a>
