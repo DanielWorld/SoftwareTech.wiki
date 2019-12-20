@@ -9,6 +9,7 @@ Welcome to the SoftwareTech wiki!
 
 ### Service
 * <a href="https://developer.android.com/guide/components/bound-services.html?hl=en">bound services</a>
+* <a href="https://developer.android.com/guide/components/aidl?hl=en">AIDL overview</a>
 
 ### Thread
 * <a href="https://developer.android.com/reference/java/lang/Thread">Thread overview</a>
