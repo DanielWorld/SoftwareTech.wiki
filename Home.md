@@ -13,9 +13,15 @@ Welcome to the SoftwareTech wiki!
 
 ### Thread
 * <a href="https://developer.android.com/reference/java/lang/Thread">Thread overview</a>
-* <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler</a>
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
+* <a href="https://dpdpwl.tistory.com/13">Thread.join()</a>
+* <a href="https://itmining.tistory.com/4">Thread concept</a>
+* <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
+
+### Handler, Thread, Looper
+* <a href="https://itmining.tistory.com/5?category=640759">Thread, Looper, Handler Part1</a>
+* <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler Part2</a>
 
 ### Audio input
 * <a href="https://developer.android.com/guide/topics/media/sharing-audio-input">Sharing audio input</a>
@@ -24,8 +30,9 @@ Welcome to the SoftwareTech wiki!
 ### Broadcast
 * <a href="https://developer.android.com/guide/components/broadcasts">Broadcast overview</a>
 
-### Lock
-* <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
+### Java
+* <a href="https://arer.tistory.com/48">StringTokenizer</a>
+* <a href="https://arer.tistory.com/50?category=490223">매개변수(Parameter) 전달방식</a>
 
 ### GC
 * <a href="https://www.baeldung.com/java-finalize">Finalizer</a>
@@ -45,14 +52,6 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/reference/android/os/StrictMode.html">StrictMode reference</a> and <a href="https://brunch.co.kr/@oemilk/105">StrickMode guide</a>
 * <a href="https://victor8481.tistory.com/281">How to analyze ANR log</a> and <a href="https://developer.android.com/topic/performance/vitals/anr">Part2</a>
 
-***
-# Java
-* <a href="https://arer.tistory.com/48">StringTokenizer</a>
-* <a href="https://arer.tistory.com/50?category=490223">매개변수(Parameter) 전달방식</a>
-
-### Thread
-* <a href="https://dpdpwl.tistory.com/13">Thread.join()</a>
-* <a href="https://itmining.tistory.com/4">Thread concept</a>
 ***
 
 # Regular Expression
