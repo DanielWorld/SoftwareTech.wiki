@@ -49,7 +49,10 @@ Welcome to the SoftwareTech wiki!
 # Java
 * <a href="https://arer.tistory.com/48">StringTokenizer</a>
 * <a href="https://arer.tistory.com/50?category=490223">매개변수(Parameter) 전달방식</a>
+
+### Thread
 * <a href="https://dpdpwl.tistory.com/13">Thread.join()</a>
+* <a href="https://itmining.tistory.com/4">Thread concept</a>
 ***
 
 # Regular Expression
