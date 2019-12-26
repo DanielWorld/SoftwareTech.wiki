@@ -16,7 +16,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
 * <a href="https://dpdpwl.tistory.com/13">Thread.join()</a>
-* <a href="https://itmining.tistory.com/4">Thread concept</a>
+* <a href="https://itmining.tistory.com/4">Thread 개념 및 사용법</a>
 * <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
 
 ### Handler, Thread, Looper
