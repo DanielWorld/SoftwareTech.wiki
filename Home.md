@@ -34,6 +34,8 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font">Android Font metrics for top-ascent-baseline-descent-bottom lines</a>
 * <a href="https://github.com/suragch/AndroidFontMetrics">Android's font metrics git project</a>
 * <a href="https://simsimjae.tistory.com/269">Canvas.save() & Canvas.restore()</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Paint">Paint</a>
+
 ### Test tool
 * <a href="https://raygun.com/blog/android-testing-with-junit-mockito-and-robolectric/">Mockito vs robolectric</a>
 
