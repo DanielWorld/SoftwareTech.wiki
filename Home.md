@@ -41,6 +41,10 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://simsimjae.tistory.com/269">Canvas.save() & Canvas.restore()</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Paint">Paint</a>
 
+### SVG
+* <a href="http://tutorials.jenkov.com/svg/path-element.html">SVG path element overview</a>
+* <a href="http://tutorials.jenkov.com/svg/path-element.html#path-commands">SVG path commands definition</a>
+
 ### Test tool
 * <a href="https://raygun.com/blog/android-testing-with-junit-mockito-and-robolectric/">Mockito vs robolectric</a>
 
