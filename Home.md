@@ -46,6 +46,11 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://victor8481.tistory.com/281">How to analyze ANR log</a> and <a href="https://developer.android.com/topic/performance/vitals/anr">Part2</a>
 
 ***
+# Java
+* <a href="https://arer.tistory.com/48">StringTokenizer</a>
+* <a href="https://arer.tistory.com/50?category=490223">매개변수(Parameter) 전달방식</a>
+
+***
 
 # Regular Expression
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Regular-Expression">Regular Expression</a>
