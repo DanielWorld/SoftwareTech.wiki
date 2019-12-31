@@ -81,7 +81,3 @@ Welcome to the SoftwareTech wiki!
 * Upload & Download a large file in chunks size
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
-
-### cURL
-* <a href="https://gist.github.com/jgilfelt/42d1c020cc66d3f0a0d7">cURL example code</a>
-* What is cURL and how to use?
