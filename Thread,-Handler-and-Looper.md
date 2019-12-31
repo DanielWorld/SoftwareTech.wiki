@@ -1,1 +1,2 @@
-Under the construction.
+Before starts...
+1. https://academy.realm.io/kr/posts/android-thread-looper-handler/
