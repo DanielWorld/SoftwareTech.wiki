@@ -19,8 +19,6 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://dpdpwl.tistory.com/13">Thread.join()</a>
 * <a href="https://itmining.tistory.com/4">Thread 개념 및 사용법</a>
 * <a href="https://howtodoinjava.com/java/multi-threading/object-vs-class-level-locking/">Object vs Class level lock</a>
-* <a href="https://itmining.tistory.com/5?category=640759">Thread, Looper, Handler Part1</a>
-* <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">Thread, Looper, Handler Part2</a>
 
 ### Audio input
 * <a href="https://developer.android.com/guide/topics/media/sharing-audio-input">Sharing audio input</a>
