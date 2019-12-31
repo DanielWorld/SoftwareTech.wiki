@@ -31,6 +31,7 @@ Welcome to the SoftwareTech wiki!
 ### Java
 * <a href="https://arer.tistory.com/48">StringTokenizer</a>
 * <a href="https://arer.tistory.com/50?category=490223">매개변수(Parameter) 전달방식</a>
+* <a href="https://www.tutorialspoint.com/java/java_overview.htm">Java overview</a>
 
 ### GC
 * <a href="https://www.baeldung.com/java-finalize">Finalizer</a>
@@ -64,7 +65,7 @@ Welcome to the SoftwareTech wiki!
 # Design Pattern
 * <a href="https://academy.realm.io/kr/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android/">MVC-MVP-MVVM on Android</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern">Builder Pattern</a>
-* Singleton pattern, builder pattern, MVP 패턴, MVVM 패턴
+* <a href="https://www.geeksforgeeks.org/software-design-patterns/">Software Design Pattern</a>
 
 ***
 
