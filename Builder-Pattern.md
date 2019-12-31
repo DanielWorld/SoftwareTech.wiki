@@ -1,4 +1,5 @@
-Constructor 의 파라미터를 다양하게 조합해서 사용해야 할 때, Constructor 가 쓸데없이 많아지는 코드를 방지하기 위해 사용하는 Design Pattern
+constructor 의 파라미터를 다양하게 조합해서 사용해야 할 때, <br>
+constructor 가 쓸데없이 많아지는 코드를 방지하기 위해 사용하는 Design Pattern
 <br /><br />
 
 코드 예시
