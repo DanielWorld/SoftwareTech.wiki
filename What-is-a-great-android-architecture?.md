@@ -1,2 +1,2 @@
 Before starts...
-1. Apply clean architecture in android (https://academy.realm.io/kr/posts/clean-architecture-in-android/)
+1. Clean Architecture in android (https://academy.realm.io/kr/posts/clean-architecture-in-android/)
