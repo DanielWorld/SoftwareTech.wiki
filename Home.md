@@ -12,7 +12,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/guide/components/aidl?hl=en">AIDL overview</a>
 
 ### Thread
-* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/Thread,-Handler-and-Looper">Thread, Handler, Looper 의 연결관계</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/The-process-of-Thread,-Handler-and-Looper">Thread, Handler, Looper 의 연결관계</a>
 * <a href="https://developer.android.com/reference/java/lang/Thread">Thread overview</a>
 * <a href="https://www.geeksforgeeks.org/java-lang-stacktraceelement-class-java/">StackTraceElement</a>
 * <a href="https://medium.com/@yosimizrachi/advanced-exception-handling-thread-uncaughtexceptionhandler-c72e013da092">Thread.UncaughtExceptionHandler</a>
