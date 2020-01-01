@@ -1,2 +1,3 @@
 Before starts...
-1. https://academy.realm.io/kr/posts/android-thread-looper-handler/
+1. Thread & Looper & Handler in android <br>
+(https://academy.realm.io/kr/posts/android-thread-looper-handler/)
