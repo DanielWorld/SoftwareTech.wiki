@@ -1,2 +1,3 @@
 Before starts...
 1. Clean Architecture in android (https://academy.realm.io/kr/posts/clean-architecture-in-android/)
+2. MVC & MVP & MVVM on android (https://github.com/DanielWorld/SoftwareTech/wiki/MVC-&-MVP-&-MVVM)
