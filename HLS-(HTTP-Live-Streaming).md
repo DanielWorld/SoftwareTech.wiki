@@ -1,2 +1,3 @@
 Before start...
-1. [HLS (HTTP Live Streaming) overview](http://darkit.egloos.com/v/206001)
+1. HLS (HTTP Live Streaming) overview
+(http://darkit.egloos.com/v/206001)
