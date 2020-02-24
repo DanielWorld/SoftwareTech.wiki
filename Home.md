@@ -1,6 +1,9 @@
 Welcome to the SoftwareTech wiki!
 
 ***
+# Software Engineer
+
+* <a href="https://sjh836.tistory.com/11">What is Transaction?</a>
 
 # Android
 
