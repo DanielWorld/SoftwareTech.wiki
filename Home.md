@@ -84,6 +84,7 @@ Welcome to the SoftwareTech wiki!
 * <a href="http://meetup.toast.com/posts/92">RESTful API</a>
 * <a href="https://jongmin92.github.io/2018/01/31/Programming/android-customize-network-timeouts/">Connect Timeout vs Read Timeout vs Write Timeout in Retrofit 2.0</a>
 * <a href="https://brownbears.tistory.com/450">GraphQL</a>
+* <a href="https://www.taniarascia.com/making-api-requests-postman-curl/">cURL with Postman</a>
 * Upload & Download a large file in chunks size
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
