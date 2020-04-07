@@ -93,3 +93,4 @@ Welcome to the SoftwareTech wiki!
 # GraphQL
 * <a href="https://brownbears.tistory.com/450">GraphQL 이란?</a>
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/%5BGraphQL%5D-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EB%A1%9C-%EB%B6%80%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0">원격 서버로부터 schema.json 파일 받기</a>
+* <a href="https://android.jlelse.eu/implementing-apollo-client-in-android-studio-2d018fb36cd9">Apollo client Android Studio 와 연동하기</a>
