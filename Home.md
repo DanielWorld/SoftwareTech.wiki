@@ -83,8 +83,13 @@ Welcome to the SoftwareTech wiki!
 # Network
 * <a href="http://meetup.toast.com/posts/92">RESTful API</a>
 * <a href="https://jongmin92.github.io/2018/01/31/Programming/android-customize-network-timeouts/">Connect Timeout vs Read Timeout vs Write Timeout in Retrofit 2.0</a>
-* <a href="https://brownbears.tistory.com/450">GraphQL</a>
 * <a href="https://www.taniarascia.com/making-api-requests-postman-curl/">cURL with Postman</a>
 * Upload & Download a large file in chunks size
 * HTTP/2
 * Database (index ? PK? FK? 기타 기본상식들...)
+
+***
+
+# GraphQL
+* <a href="https://brownbears.tistory.com/450">GraphQL 이란?</a>
+* <a href="https://github.com/DanielWorld/SoftwareTech/wiki/%5BGraphQL%5D-%EC%9B%90%EA%B2%A9-%EC%84%9C%EB%B2%84%EB%A1%9C-%EB%B6%80%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0">원격 서버로부터 schema.json 파일 받기</a>
