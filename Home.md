@@ -60,6 +60,8 @@ Welcome to the SoftwareTech wiki!
 * <a href="https://developer.android.com/reference/android/os/StrictMode.html">StrictMode reference</a> and <a href="https://brunch.co.kr/@oemilk/105">StrickMode guide</a>
 * <a href="https://victor8481.tistory.com/281">How to analyze ANR log</a> and <a href="https://developer.android.com/topic/performance/vitals/anr">Part2</a>
 
+### <a href="https://projectnoteblog.wordpress.com/2016/12/12/adb-screen-capture하기/">adb screenshot command</a>
+
 ***
 
 # Regular Expression
