@@ -105,4 +105,4 @@ Welcome to the SoftwareTech wiki!
 ***
 
 # Common
-* <a href="https://medium.com/@daptronic/the-android-emulator-and-charles-proxy-a-love-story-595c23484e02">Charles 로 Android emulator traffic intercept</a>
+* <a href="https://developers.google.com/admob/android/charles?hl=ko">Charles 로 Android emulator traffic intercept</a>
