@@ -101,3 +101,8 @@ Welcome to the SoftwareTech wiki!
 
 # Gradle
 * <a href="https://docs.gradle.org/current/userguide/dynamic_versions.html#sec:refreshing-dependencies">모든 dependencies refresh</a>
+
+***
+
+# Common
+* <a href="https://medium.com/@daptronic/the-android-emulator-and-charles-proxy-a-love-story-595c23484e02">Charles 로 Android emulator traffic intercept</a>
