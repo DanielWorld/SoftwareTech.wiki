@@ -7,5 +7,5 @@ a single class which is responsible to create an object while making sure that o
 
 ### Q1-2) Singleton 패턴의 장단점에 대해서 간략히 설명해주세요.
 
-### Q1-3) 프로젝트에 투입되어 앱을 개발하시면서 실제 어떤 경우에 Singleton 패턴을 사용했었는지 사례들을 알려주실 수 있을까요?
+### Q1-3) 프로젝트에 투입되어 앱을 개발하시면서 실제 어떤 상황에서 왜 Singleton 패턴을 사용했었는지를 간략히 알려주실 수 있을까요?
 
