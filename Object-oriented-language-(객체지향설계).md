@@ -1,4 +1,11 @@
 ### 객체지향 5대 원칙 (SOLID)
 
 TODO: 추후 정리 필요
-https://dev-momo.tistory.com/entry/SOLID-%EC%9B%90%EC%B9%99#:~:text=%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%205%EB%8C%80%20%EC%9B%90%EC%B9%99,%EB%94%B0%EC%84%9C%20SOILD%20%EC%9B%90%EC%B9%99%EC%9D%B4%EB%9D%BC%EA%B3%A0%20%EB%B6%80%EB%A5%B8%EB%8B%A4.
+
+### <a name="single-responsibility-principle">1. Single Responsiblity Principle (단일 책임 원칙)</a>
+### <a name="open-closed-principle">2. Open-Closed Principle (개방-패쇄 원칙)</a>
+### <a name="liskov-substitution-principle">3. Liskov Substitution Principle (리스코프 치환 원칙)</a>
+### <a name="dependency-inversion-principle">4. Dependency Inversion Principle (의존 역전 원칙)</a>
+### <a name="interface-segregation-principle">5. Interface Segregation Principle (인터페이스 분리 원칙)</a>
+
+출처: https://dev-momo.tistory.com/entry/SOLID-원칙 [Programming Note]
