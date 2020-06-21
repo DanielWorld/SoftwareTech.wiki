@@ -1,4 +1,4 @@
-### [Singleton Design Pattern 이란?](#what_is_singleton_pattern)
+### [Singleton Design Pattern 이란?](#what-is-singleton-pattern)
 하나의 클래스에 하나의 **객체**만 생성 하도록 하며, 생성된 객체를 어디에서든지 참조할 수 있도록 하는 패턴
 하나의 **인스턴스**만을 생성하는 책임이 있으며 getInstance **전역 메서드**를 통해 모든 클라이언트에게 동일한 **인스턴스**를 반환하는 작업을 수행한다.
 
@@ -17,7 +17,7 @@
 
 결론 : 꼭 필요한 경우아니면 지양해야함. (적절히 잘 쓰면 아주 좋음)
 
-### [How to solve avoid race condition of Singleton in Multithreading](#avoid_race_condition_singleton_in_multithreading)
+### [How to solve avoid race condition of Singleton in Multithreading](.#avoid_race_condition_singleton_in_multithreading)
 
 - 정적 변수에 인스턴스를 만들어 바로 초기화하는 방법 (Eager Initialization)
 ```java
