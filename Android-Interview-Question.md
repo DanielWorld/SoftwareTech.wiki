@@ -11,4 +11,4 @@
 
 ***
 
-### Q2-1) [Builder 패턴에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
+### Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
