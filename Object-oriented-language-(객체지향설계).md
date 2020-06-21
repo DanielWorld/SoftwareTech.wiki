@@ -1,0 +1,4 @@
+### 객체지향 5대 원칙 (SOLID)
+
+TODO: 추후 정리 필요
+https://dev-momo.tistory.com/entry/SOLID-%EC%9B%90%EC%B9%99#:~:text=%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%205%EB%8C%80%20%EC%9B%90%EC%B9%99,%EB%94%B0%EC%84%9C%20SOILD%20%EC%9B%90%EC%B9%99%EC%9D%B4%EB%9D%BC%EA%B3%A0%20%EB%B6%80%EB%A5%B8%EB%8B%A4.
