@@ -1,10 +1,9 @@
 ### Q1) 안드로이드 앱을 개발하시면서 주로 어떤 디자인 패턴들을 사용하셨나요?
-- 안드로이드 모듈 개발을 하면서 여러가지 디자인 패턴들을 사용했는데, 주로 **Singleton 패턴**, **Builder 패턴**, **MVP 패턴**을 사용했습니다.
+- 안드로이드 모듈 개발을 하면서 여러가지 디자인 패턴들을 사용했는데, 주로 **[Singleton 패턴](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern)**, **Builder 패턴**, **MVP 패턴**을 사용했습니다.
 
-### Q1-1) Singleton 패턴에 대해서 간략히 설명해주세요. [create an anchor](#anchors-in-markdown)
+### Q1-1) Singleton 패턴에 대해서 간략히 설명해주세요.
 
-전역 변수를 사용하지 않고 객체를 하나만 생성 하도록 하며, 생성된 객체를 어디에서든지 참조할 수 있도록 하는 패턴
-하나의 인스턴스만을 생성하는 책임이 있으며 getInstance 메서드를 통해 모든 클라이언트에게 동일한 인스턴스를 반환하는 작업을 수행한다.
+https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#what-is-singleton-pattern
 
 ### Q1-2) Singleton 패턴의 장단점에 대해서 간략히 설명해주세요.
 
