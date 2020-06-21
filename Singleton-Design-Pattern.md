@@ -13,7 +13,8 @@
 
 싱글톤 인스턴스가 너무 많은 일을 하거나 많은 데이터를 공유시킬 경우 다른 클래스의 인스턴스들 간에 결합도가 높아져 **"개방-폐쇄 원칙"** 을 위배하게 된다. (=**객체 지향 설계 원칙**에 어긋남) 따라서 수정이 어려워지고 테스트하기 어려워진다.
 
-**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 (경합 조건 **Race condition**) : 경합 조건이란? 메모리와 같은 동일한 자원을 2개 이상의 스레드가 이용하려고 경합하는 현상 (Lazy initialization (늦은 초기화 방식)을 사용할 경우 문제가 발생)
+**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 ([경합 조건](#race-condition))
+-> Lazy initialization (늦은 초기화 방식)을 사용할 경우 문제가 발생
 
 결론 : 꼭 필요한 경우아니면 지양해야함. (적절히 잘 쓰면 아주 좋음)
 
@@ -95,3 +96,8 @@ public class InitializationOnDemandHolderIdiom {
     }
 }
 ```
+
+***
+
+용어설명 
+- [Race condition (경합조건)](#race-condition) : 메모리와 같은 동일한 자원을 2개 이상의 스레드가 이용하려고 경합하는 현상
