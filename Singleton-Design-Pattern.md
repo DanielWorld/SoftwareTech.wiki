@@ -1,8 +1,8 @@
-### [Singleton Design Pattern 이란?](#what-is-singleton-pattern)
+### <a name="what-is-singleton-pattern">Singleton Design Pattern 이란?</a>
 하나의 클래스에 하나의 **객체**만 생성 하도록 하며, 생성된 객체를 어디에서든지 참조할 수 있도록 하는 패턴
 하나의 **인스턴스**만을 생성하는 책임이 있으며 getInstance **전역 메서드**를 통해 모든 클라이언트에게 동일한 **인스턴스**를 반환하는 작업을 수행한다.
 
-### [Singleton Pros and Cons](#singleton-pattern-pros-and-cons)
+### <a name="singleton-pattern-pros-and-cons">Singleton Pros and Cons</a>
 1. 장점 :
 
 - 고정된 메모리 영역을 얻으면서 한번의 new로 인스턴스를 사용하기 때문에 메모리 낭비를 방지할 수 있음
@@ -13,12 +13,12 @@
 
 싱글톤 인스턴스가 너무 많은 일을 하거나 많은 데이터를 공유시킬 경우 다른 클래스의 인스턴스들 간에 결합도가 높아져 **"개방-폐쇄 원칙"** 을 위배하게 된다. (=**객체 지향 설계 원칙**에 어긋남) 따라서 수정이 어려워지고 테스트하기 어려워진다.
 
-**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 (경합 조건)
+**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 ([경합 조건](#race-condition))
 -> Lazy initialization (늦은 초기화 방식)을 사용할 경우 문제가 발생
 
 결론 : 꼭 필요한 경우아니면 지양해야함. (적절히 잘 쓰면 아주 좋음)
 
-### [How to solve avoid race condition of Singleton in Multithreading](#avoid-race-condition-singleton-in-multithreading)
+### <a name="avoid-race-condition-singleton-in-multithreading">How to solve avoid race condition of Singleton in Multithreading</a>
 
 - 정적 변수에 인스턴스를 만들어 바로 초기화하는 방법 (Eager Initialization)
 ```java
@@ -100,4 +100,4 @@ public class InitializationOnDemandHolderIdiom {
 ***
 
 용어설명 
-- [Race condition (경합조건)](#race-condition) : 메모리와 같은 동일한 자원을 2개 이상의 스레드가 이용하려고 경합하는 현상
+- <a name="race-condition">Race condition (경합조건)</a> : 메모리와 같은 동일한 자원을 2개 이상의 스레드가 이용하려고 경합하는 현상
