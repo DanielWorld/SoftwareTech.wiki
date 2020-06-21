@@ -13,7 +13,7 @@
 
 싱글톤 인스턴스가 너무 많은 일을 하거나 많은 데이터를 공유시킬 경우 다른 클래스의 인스턴스들 간에 결합도가 높아져 **"개방-폐쇄 원칙"** 을 위배하게 된다. (=**객체 지향 설계 원칙**에 어긋남) 따라서 수정이 어려워지고 테스트하기 어려워진다.
 
-**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 ([경합 조건](#race-condition))
+**multithreading** 환경에서 Singleton 패턴을 사용한 클래스에 접근할 때, instance 가 1개 이상 생성되는 경우가 발생 ([경합 조건](https://github.com/DanielWorld/SoftwareTech/wiki/Terminology#race-condition))
 -> Lazy initialization (늦은 초기화 방식)을 사용할 경우 문제가 발생
 
 결론 : 꼭 필요한 경우아니면 지양해야함. (적절히 잘 쓰면 아주 좋음)
@@ -67,10 +67,10 @@ public class Printer {
    }
 }
 ```
-인스턴스를 만드는 메서드를 [임계 구역](#critical-section)으로 변경
+인스턴스를 만드는 메서드를 [임계 구역](https://github.com/DanielWorld/SoftwareTech/wiki/Terminology#critical-section)으로 변경
 
 1) 다중 스레드 환경에서 동시에 여러 스레드가 getPrinter 메서드를 소유하는 객체에 접근하는 것을 방지한다.
-공유 변수에 접근하는 부분을 [임계 구역](#critical-section)으로 변경
+공유 변수에 접근하는 부분을 [임계 구역](https://github.com/DanielWorld/SoftwareTech/wiki/Terminology#critical-section)으로 변경
 
 2) 여러 개의 스레드가 하나뿐인 counter 변수 값에 동시에 접근해 갱신하는 것을 방지한다.
 getInstance()에 Lock을 하는 방식이라 속도가 느리다.
@@ -96,9 +96,3 @@ public class InitializationOnDemandHolderIdiom {
     }
 }
 ```
-
-***
-
-용어설명 
-- <a name="race-condition">Race condition (경합 조건)</a> : 메모리와 같은 동일한 자원을 2개 이상의 스레드가 이용하려고 경합하는 현상
-- <a name="critical-section">Critical section (임계 구역)</a> : 동시에 접근해서는 안되는 공유 자원(자료 구조 또는 장치)을 접근하는 코드의 일부. 오직 하나의 스레드만 접근을 허용함 
