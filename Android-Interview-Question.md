@@ -13,3 +13,7 @@
 ***
 
 * Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
+
+# Thread
+
+* Q1) [Thread, Looper, Handler 작동 원리에 대해서 간략히 설명해주세요](https://academy.realm.io/kr/posts/android-thread-looper-handler/)
