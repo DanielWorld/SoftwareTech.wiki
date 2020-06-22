@@ -60,7 +60,7 @@ companion object fun main(args : IntArray) {
 }
 ```
 인터페이스를 사용하여 동일한 동작 요청에 따라 다른 값을 리턴하도록 구현하였으며, 기존의 인터페이스를 해치지 않으면서 추가 입력만으로 문제가 해결된다.
-이와 같은 설계를 디자인 패턴에서는 Strategy Pattern(전략 패턴)이라고 한다.
+이와 같은 설계를 디자인 패턴에서는 [Strategy Pattern(전략 패턴)](https://github.com/DanielWorld/SoftwareTech/wiki/Strategy-Pattern#what-is-strategy-pattern)이라고 한다.
 
 ### <a name="liskov-substitution-principle">3. Liskov Substitution Principle (리스코프 치환 원칙)</a>
 ### <a name="dependency-inversion-principle">4. Dependency Inversion Principle (의존 역전 원칙)</a>
