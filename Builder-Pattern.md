@@ -1,6 +1,6 @@
 ### Builder Pattern 이란?
 
-생성자 (constructor) 의 파라미터를 다양하게 조합해서 사용해야 할 때, <br>
+생성자 (constructor) 의 인자값들을 다양하게 조합해서 사용해야 할 때, <br>
 생성자 (constructor) 가 쓸데없이 많아지는 코드를 방지하기 위해 사용하는 Design Pattern <br>
 
 클래스 내부에 Builder 클래스가 존재하여 Builder 를 이용해 필요한 값들만 받을 수 있도록 하며, Builder 인스턴스를 클래스의 확장자 인자로 받아 생선된 클래스 인스턴스로만 접근 가능하도록 하는 디자인 패턴
