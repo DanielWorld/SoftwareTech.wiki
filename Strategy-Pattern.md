@@ -1,1 +1,1 @@
-### <a name="">What is Strategy Pattern?</a>
+### <a name="what-is-strategy-pattern">What is Strategy Pattern?</a>
