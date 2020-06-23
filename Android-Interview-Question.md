@@ -14,6 +14,8 @@
 
 * Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
 
+* Q2-2) [Stragegy 패턴에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Strategy-Pattern)
+
 ***
 
 * Q3) 출력물 끝에 JAVA 라는 signature 을 추가하는 Printer 가 존재한다. 만약 Kotlin 라는 signature 를 지원해달라고 요청이 올 경우, 아래의 코드를 어떻게 변경할 것인가요?
