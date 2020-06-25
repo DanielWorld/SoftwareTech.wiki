@@ -38,3 +38,7 @@ companion object fun main(args : IntArray) {
 # Thread
 
 * Q1) [Thread, Looper, Handler 작동 원리에 대해서 간략히 설명해주세요](https://academy.realm.io/kr/posts/android-thread-looper-handler/)
+
+# Kotlin
+
+* Q1) [중첩 클래스(Nested class) 와 내부 클래스 (Inner class) 에 대해서 간략히 설명해주세요](https://shinjekim.github.io/kotlin/2019/08/29/Kotlin-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)%EC%99%80-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4(nested-class)/)
