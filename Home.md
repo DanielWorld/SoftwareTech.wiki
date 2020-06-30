@@ -1,4 +1,4 @@
-Welcome to the SoftwareTech wiki!
+Welcome to the SoftwareTech wiki! (Development tip!)
 
 ***
 # Software Engineer
