@@ -1,3 +1,10 @@
+| 목차 |
+| --- |
+| [Design Pattern](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#design-pattern) |
+| [Thread](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#thread) |
+| [Kotlin](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#kotlin) |
+
+
 # Design Pattern
 
 * Q1) 안드로이드 앱을 개발하시면서 주로 어떤 디자인 패턴들을 사용하셨나요?
