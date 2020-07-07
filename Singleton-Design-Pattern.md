@@ -1,5 +1,5 @@
 ### <a name="what-is-singleton-pattern">Singleton Design Pattern 이란?</a>
-하나의 클래스에 하나의 **객체**만 생성 하도록 하며, 생성된 객체를 어디에서든지 참조할 수 있도록 하는 패턴
+하나의 클래스에 하나의 **객체**만 생성 하도록 하며, 생성된 객체를 어디에서든지 참조할 수 있도록 하는 패턴 <br>
 하나의 **인스턴스**만을 생성하는 책임이 있으며 getInstance **전역 메서드**를 통해 모든 클라이언트에게 동일한 **인스턴스**를 반환하는 작업을 수행한다.
 
 ### <a name="singleton-pattern-pros-and-cons">Singleton Pros and Cons</a>
