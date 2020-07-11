@@ -3,6 +3,7 @@
 | [Design Pattern](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#design-pattern) |
 | [Thread](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#thread) |
 | [Kotlin](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#kotlin) |
+| [Network](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#network) |
 
 
 # Design Pattern
@@ -51,3 +52,9 @@ companion object fun main(args : IntArray) {
 # Kotlin
 
 * Q1) [Kotlin 언어에서 중첩 클래스(Nested class) 와 내부 클래스 (Inner class) 를 제공하는데, 특별한 경우가 아니라면, 내부 클래스를 지양하고 중첩 클래스 사용을 권장하는 이유에 대해서 설명해주세요](https://shinjekim.github.io/kotlin/2019/08/29/Kotlin-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)%EC%99%80-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4(nested-class)/)
+
+# Network
+
+* Q1) Graphql 이란 무엇인가요?
+
+* Q2) Graphql 이 Restful API 과 비교했을 때 장단점은 무엇이 있을까요?
