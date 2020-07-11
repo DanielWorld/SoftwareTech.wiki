@@ -10,9 +10,9 @@
 
 * Q1) 안드로이드 앱을 개발하시면서 주로 어떤 디자인 패턴들을 사용하셨나요?
 
-* Q1-1) [Singleton 패턴에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#what-is-singleton-pattern)
+* Q1-1) [Singleton 패턴에 대해서 아시는대로 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#what-is-singleton-pattern)
 
-* Q1-2) [Singleton 패턴의 장단점에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#singleton-pattern-pros-and-cons)
+* Q1-2) [Singleton 패턴의 장단점에 대해서 아시는대로 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#singleton-pattern-pros-and-cons)
 
 * Q1-3) [Singleton 패턴에서 multithread 환경에서 발생하는 race condition 이슈 방지하는 방법](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern#avoid-race-condition-singleton-in-multithreading)
 
@@ -22,11 +22,11 @@
 
 ***
 
-* Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
+* Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 아시는대로 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
 
-* Q2-2) [Factory 패턴에 대해서 간략히 설명해주세요](https://github.com/DanielWorld/SoftwareTech/wiki/Factory-Pattern)
+* Q2-2) [Factory 패턴에 대해서 아시는대로 설명해주세요](https://github.com/DanielWorld/SoftwareTech/wiki/Factory-Pattern)
 
-* Q2-3) [Stragegy 패턴에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Strategy-Pattern)
+* Q2-3) [Stragegy 패턴에 대해서 아시는대로 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Strategy-Pattern)
 
 ***
 
@@ -49,7 +49,7 @@ companion object fun main(args : IntArray) {
 
 # Thread
 
-* Q1) [Thread, Looper, Handler 작동 원리에 대해서 간략히 설명해주세요](https://academy.realm.io/kr/posts/android-thread-looper-handler/)
+* Q1) [Thread, Looper, Handler 작동 원리에 대해서 아시는대로 설명해주세요](https://academy.realm.io/kr/posts/android-thread-looper-handler/)
 
 # Kotlin
 
