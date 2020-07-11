@@ -18,6 +18,8 @@
 
 * Q1-4) 프로젝트에 투입되어 앱을 개발하시면서 실제 어떤 상황에서 왜 [Singleton 패턴](https://github.com/DanielWorld/SoftwareTech/wiki/Singleton-Design-Pattern)을 사용했었는지를 간략히 알려주실 수 있을까요?
 
+* Q1-5) Singleton 패턴 대신에, static 선언한 메소드들을 구현해서 사용하면 안되나요? 
+
 ***
 
 * Q2-1) [Builder 패턴은 무엇이며 왜 사용되는지에 대해서 간략히 설명해주세요.](https://github.com/DanielWorld/SoftwareTech/wiki/Builder-Pattern)
