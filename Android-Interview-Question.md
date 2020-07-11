@@ -51,7 +51,7 @@ companion object fun main(args : IntArray) {
 
 # Kotlin
 
-* Q1) [Kotlin 언어에서 중첩 클래스(Nested class) 와 내부 클래스 (Inner class) 를 제공하는데, 특별한 경우가 아니라면, 내부 클래스를 지양하고 중첩 클래스 사용이 더 나은 이유에 대해서 설명해주세요](https://shinjekim.github.io/kotlin/2019/08/29/Kotlin-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)%EC%99%80-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4(nested-class)/)
+* Q1) [Kotlin 언어에서 중첩 클래스(Nested class) 와 내부 클래스 (Inner class) 를 제공하는데, 둘 중에 하나를 사용한다고 가정시 특별한 경우가 아니라면, 내부 클래스를 지양하고 중첩 클래스 사용이 더 나은 이유에 대해서 설명해주세요](https://shinjekim.github.io/kotlin/2019/08/29/Kotlin-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4(inner-class)%EC%99%80-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4(nested-class)/)
 
 # Network
 
