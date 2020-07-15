@@ -57,6 +57,4 @@ companion object fun main(args : IntArray) {
 
 # Network
 
-* Q1) Graphql 이란 무엇인가요?
-
-* Q2) Graphql 이 Restful API 과 비교했을 때 장단점은 무엇이 있을까요?
+* Q1) [Graphql 은 무엇이며 Restful API 과 비교했을 때 장단점은 무엇이 있을까요?](https://brownbears.tistory.com/450)
