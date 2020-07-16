@@ -4,6 +4,7 @@
 | [Thread](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#thread) |
 | [Kotlin](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#kotlin) |
 | [Network](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#network) |
+| [Media](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question#media) |
 
 
 # Design Pattern
@@ -58,3 +59,7 @@ companion object fun main(args : IntArray) {
 # Network
 
 * Q1) [Graphql 은 무엇이며 Restful API 과 비교했을 때 장단점은 무엇이 있을까요?](https://brownbears.tistory.com/450)
+
+# Media
+
+* Q1) [Android Audio focus 관리에 대해서 아시는대로 설명해주세요](https://developer.android.com/guide/topics/media-apps/audio-focus)
