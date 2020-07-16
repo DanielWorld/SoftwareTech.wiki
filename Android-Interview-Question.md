@@ -62,4 +62,4 @@ companion object fun main(args : IntArray) {
 
 # Media
 
-* Q1) [Android Audio focus 관리에 대해서 아시는대로 설명해주세요](https://developer.android.com/guide/topics/media-apps/audio-focus)
+* Q1) [Android 에서 제공하는 기능 중 하나인 Audio focus 대해서 아시는대로 설명해주세요](https://developer.android.com/guide/topics/media-apps/audio-focus)
