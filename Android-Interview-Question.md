@@ -60,7 +60,7 @@ companion object fun main(args : IntArray) {
 
 * Q1) [Graphql 은 무엇이며 Restful API 과 비교했을 때 장단점은 무엇이 있을까요?](https://brownbears.tistory.com/450)
 
-* Q2) InputStream vs OutputStream 및 사용용도
+* Q2) Java 에서 제공하는 InputStream vs OutputStream 클래스 및 사용용도
 
 # Media
 
