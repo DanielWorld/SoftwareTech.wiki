@@ -108,4 +108,4 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 
 # Common
 * <a href="https://developers.google.com/admob/android/charles?hl=ko">Charles 로 Android emulator traffic intercept</a>
-* Android Studio maven cache file 위치 : `~/.gradle/caches/moduels2/files-2.1/`
+* Android Studio maven cache file 위치 : `/Users/{user}/.gradle/caches/moduels2/files-2.1/`
