@@ -35,11 +35,11 @@
 
 ***
 
-* Q6) [MVC vs MVP vs MVVM 에 대해서 각각 아시는대로 설명해주세요](https://youtu.be/bjVAVm3t5cQ)
+* Q5) [MVC vs MVP vs MVVM 에 대해서 각각 아시는대로 설명해주세요](https://youtu.be/bjVAVm3t5cQ)
 
 ***
 
-* Q5) 출력물 끝에 JAVA 라는 signature 을 추가하는 Printer 가 존재한다. 만약 Kotlin 라는 signature 를 지원해달라고 요청이 올 경우, 아래의 코드를 어떻게 변경할 것인가요?
+* Q6) 출력물 끝에 JAVA 라는 signature 을 추가하는 Printer 가 존재한다. 만약 Kotlin 라는 signature 를 지원해달라고 요청이 올 경우, 아래의 코드를 어떻게 변경할 것인가요?
 
 조건 1. 객체지향원칙 중 [Open-Closed Principal 개방 폐쇄 원칙](https://github.com/DanielWorld/SoftwareTech/wiki/Object-oriented-language-(%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%EC%84%A4%EA%B3%84)#2-open-closed-principle-%EA%B0%9C%EB%B0%A9-%ED%8C%A8%EC%87%84-%EC%9B%90%EC%B9%99) 을 위반하지 않아야 합니다.
 
