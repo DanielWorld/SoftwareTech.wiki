@@ -5,6 +5,8 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 
 * <a href="https://sjh836.tistory.com/11">What is Transaction?</a>
 
+* <a href="https://www.telerik.com/blogs/debouncing-and-throttling-in-javascript">Debouncing and Throttling</a>
+
 # Android
 
 ### Activity
