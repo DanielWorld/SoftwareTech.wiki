@@ -108,7 +108,7 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 
 ***
 
-# Common
+# Kotlin
 * Kotlin Coroutines
   - https://medium.com/androiddevelopers/coroutines-on-android-part-i-getting-the-background-3e0e54d20bb
   - https://medium.com/androiddevelopers/coroutines-on-android-part-ii-getting-started-3bff117176dd
