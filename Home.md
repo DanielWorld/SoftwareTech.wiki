@@ -109,5 +109,12 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 ***
 
 # Common
+* Kotlin Coroutines
+  - https://medium.com/androiddevelopers/coroutines-on-android-part-i-getting-the-background-3e0e54d20bb
+  - https://medium.com/androiddevelopers/coroutines-on-android-part-ii-getting-started-3bff117176dd
+  - https://medium.com/androiddevelopers/coroutines-on-android-part-iii-real-work-2ba8a2ec2f45
+***
+
+# Common
 * <a href="https://developers.google.com/admob/android/charles?hl=ko">Charles 로 Android emulator traffic intercept</a>
 * Android Studio maven library cache file 위치 : `/Users/{user}/.gradle/caches/moduels2/files-2.1/`
