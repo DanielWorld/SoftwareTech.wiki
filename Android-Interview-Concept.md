@@ -10,10 +10,12 @@
 |         |     | 본인이 우리 팀에 기여할 수 있는 것은 어떤 것이 있을까요? (다른 사람보다 본인과 함께 일해야만 하는 이유) |
 | 이력서 질문 | 10분 | 이력서를 베이스로 질문 |
 | [기술 질문](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Question) | 20분 | 각자 기술에 맞게 질문 |
-| 인성 질문 | 10분 | 태도 / 트렌드 / 개인 / 추진력 / 주도성 |
+| 인성 질문 | 10분 | [태도](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Concept#%ED%83%9C%EB%8F%84) / [트렌드](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Concept#%ED%8A%B8%EB%A0%8C%EB%93%9C) / [개인](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Concept#%EA%B0%9C%EC%9D%B8) / [추진력](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Concept#%EA%B0%9C%EC%9D%B8) / [주도성](https://github.com/DanielWorld/SoftwareTech/wiki/Android-Interview-Concept#%EC%A3%BC%EB%8F%84%EC%84%B1) |
 | 마무리 | 5분 | 면접에서 하지못한 이야기나 아쉬웠던 점이 있을까요? 저희팀에 대한 질문이 있을까요? |
 
-## 태도
+## 인성 질문
+
+### 태도
 - 적극성 / 친화력 / 우리팀의 분위기와 잘 녹아들 수 있는지 판단.
 - 성장목표와 비전 : 10 년 후 자신은 어떤 개발자가 될 것 같나요? 그것을 위해 해야하는 일은 어떤 것이 있을까요? 팀에 도움이 되는일은 어떤 것이 있을까요?
 - 왜 우리 팀에 오고 싶은가? (와야만 하는가)
