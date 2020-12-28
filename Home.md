@@ -11,6 +11,7 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 
 ### Activity
 * <a href="https://stuff.mit.edu/afs/sipb/project/android/docs/reference/android/app/Activity.html#onNewIntent(android.content.Intent)">onNewIntent(): An activity will always be paused before receiving a new intent</a>
+* <a href="https://stuff.mit.edu/afs/sipb/project/android/docs/reference/android/app/Activity.html#onDestroy()">onDestroy()</a>
 
 ### Touch
 * <a href="https://github.com/DanielWorld/SoftwareTech/wiki/onTouchEvent">onTouchEvent</a>
