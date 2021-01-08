@@ -19,6 +19,7 @@ Welcome to the SoftwareTech wiki! (Development tip!)
 ### Service
 * <a href="https://developer.android.com/guide/components/bound-services.html?hl=en">bound services</a>
 * <a href="https://developer.android.com/guide/components/aidl?hl=en">AIDL overview</a>
+* <a href="https://codechacha.com/ko/android-jobscheduler-and-jobservice/">JobScheduler</a>
 
 ### Thread
 * <a href="https://academy.realm.io/kr/posts/android-thread-looper-handler/">The process of Thread, Handler and Looper</a>
