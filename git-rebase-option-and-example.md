@@ -1,0 +1,1 @@
+git rebase option : https://jupiny.com/2018/05/07/git-rebase-i-option/
