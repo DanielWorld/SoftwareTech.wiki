@@ -1,0 +1,2 @@
+- https://source.android.google.cn/devices/tech/ota/sign_builds?hl=ko
+- https://codechacha.com/ko/android-sign-app-with-platform-key/
