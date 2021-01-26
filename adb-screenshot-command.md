@@ -1,0 +1,1 @@
+https://projectnoteblog.wordpress.com/2016/12/12/adb-screen-capture%ED%95%98%EA%B8%B0/
