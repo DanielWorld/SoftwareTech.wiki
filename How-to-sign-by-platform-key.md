@@ -1,2 +1,3 @@
+- https://m.blog.naver.com/PostView.nhn?blogId=kymappeal&logNo=221169638938&proxyReferer=https:%2F%2Fwww.google.com%2F
 - https://source.android.google.cn/devices/tech/ota/sign_builds?hl=ko
 - https://codechacha.com/ko/android-sign-app-with-platform-key/
