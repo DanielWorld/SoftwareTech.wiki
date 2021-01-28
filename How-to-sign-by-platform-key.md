@@ -1,10 +1,3 @@
-- https://m.blog.naver.com/PostView.nhn?blogId=kymappeal&logNo=221169638938&proxyReferer=https:%2F%2Fwww.google.com%2F
-- https://source.android.google.cn/devices/tech/ota/sign_builds?hl=ko
-- https://codechacha.com/ko/android-sign-app-with-platform-key/
-
-
-간략설명
-
 # Platform Signed Key 만들기
 platform signing key를 만들기 위해서는 임의의 폴더(temp)를 만들고
 platform.pk8 그리고 platform.x509.pem 복사한다.
@@ -32,3 +25,8 @@ $ openssl pkcs8 -inform DER -nocrypt -in platform.pk8 -out platform.pem
 $ openssl pkcs12 -export -in platform.x509.pem -inkey platform.pem -out platform.p12 -password pass:android -name platform
 $ keytool -importkeystore -deststorepass android -destkeystore platform.jks -srcstoretype PKCS12 -srcstorepass android -srckeystore platform.p12
 ```
+
+## 참고
+- https://m.blog.naver.com/PostView.nhn?blogId=kymappeal&logNo=221169638938&proxyReferer=https:%2F%2Fwww.google.com%2F
+- https://source.android.google.cn/devices/tech/ota/sign_builds?hl=ko
+- https://codechacha.com/ko/android-sign-app-with-platform-key/
