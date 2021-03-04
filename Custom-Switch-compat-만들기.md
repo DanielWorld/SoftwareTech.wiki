@@ -1,0 +1,1 @@
+[thumb 과 track style 변경](http://susemi99.kr/5803/)
