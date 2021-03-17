@@ -28,3 +28,5 @@ https://cs.android.com/
 - ref. PowerManager : https://android.googlesource.com/platform/frameworks/base/+/refs/heads/master/core/java/android/os/PowerManager.java
 
 - ref. PowerManagerService : https://android.googlesource.com/platform/frameworks/base/+/master/services/core/java/com/android/server/power/PowerManagerService.java
+
+- ref. IPowerManager : https://android.googlesource.com/platform/frameworks/base/+/master/core/java/android/os/IPowerManager.aidl
