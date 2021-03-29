@@ -20,6 +20,7 @@ https://cs.android.com/
         mService.shutdown(false, "userrequested", false)
 
 ```
+- ref. Settings app : https://android.googlesource.com/platform/packages/apps/Settings.git
 
 - ref. ShutdownActivity : https://android.googlesource.com/platform/frameworks/base/+/HEAD/core/java/com/android/internal/app/ShutdownActivity.java
 
