@@ -22,6 +22,8 @@ https://cs.android.com/
 ```
 - ref. Settings app : https://android.googlesource.com/platform/packages/apps/Settings.git
 
+- ref. Wifi framework : https://android.googlesource.com/platform/packages/modules/Wifi
+
 - ref. ShutdownActivity : https://android.googlesource.com/platform/frameworks/base/+/HEAD/core/java/com/android/internal/app/ShutdownActivity.java
 
 - ref. ServiceManager : https://android.googlesource.com/platform/frameworks/base/+/master/core/java/android/os/ServiceManager.java
