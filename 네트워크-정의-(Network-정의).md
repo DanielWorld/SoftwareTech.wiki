@@ -1,9 +1,11 @@
-## IP Mode
+### IP Mode
+- Static
+- DHCP
 
-## IP address
+### IP address
 
-## Gateway
+### Gateway
 
-## Sub Netmask (Network prefix length)
+### Sub Netmask (Network prefix length)
 
-## DNS Server
+### DNS Server
