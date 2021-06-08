@@ -1,3 +1,5 @@
+- 참고용:  https://www.programmersought.com/ <-- 온갖 프로그램 관련 세부적인 low 지식들이 포함된 블로그 
+
 https://cs.android.com/
 
 
