@@ -8,10 +8,11 @@ Quite often, however, I need to copy the captured image over to my computer. Usu
 
 One method is to use screencap command via adb shell like so:
 
-
+```
 adb shell screencap -p /sdcard/screen.png
 adb pull /sdcard/screen.png
 adb shell rm /sdcard/screen.png
+```
 
 Not bad, but seems like there's some room for improvement.
 
@@ -23,10 +24,14 @@ If that sounds familiar, that's because I've dealt with this before. Unfortunate
 
 The solution is to use sed search and replace as follows:
 
+```
 adb shell screencap -p | sed 's/\r$//' > screen.png
+```
 
 Unfortunately, I found that sed fix while works on Ubuntu doesn't work on OS X. This solution using perl handles binary search and replace better:
 
+```
 adb shell screencap -p | perl -pe 's/\x0D\x0D\x0A/\x0A/g' > screen.png
+```
 
 Now we have a one-liner that grabs a screen shot from the Android device and stores directly on the computer executing the command. Beautiful.
