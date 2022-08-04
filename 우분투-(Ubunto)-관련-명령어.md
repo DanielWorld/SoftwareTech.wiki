@@ -12,3 +12,8 @@ lscpu
 ```shell
 nvidia-smi --query | fgrep 'Product Name'
 ```
+
+- CUDA 버전 확인법
+```shell
+nvcc --version
+```
