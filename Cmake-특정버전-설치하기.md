@@ -1,4 +1,5 @@
-1. 설치하고 하는 버전과 일치하는 cmake.rb commit history 를 살펴본다.
+1. 설치하고 하는 버전과 일치하는 cmake.rb commit history 를 살펴본다. <br>
+[link](https://github.com/Homebrew/homebrew-core/commits/master?after=edd5181cb7ee668336fd5c3e84678f6e34a976dd+69&branch=master&path%5B%5D=Formula&path%5B%5D=cmake.rb&qualified_name=refs%2Fheads%2Fmaster)
 <img width="565" alt="1" src="https://user-images.githubusercontent.com/9348174/223658430-2f1fe854-293b-441d-be48-20deb071dde7.png">
 
 
