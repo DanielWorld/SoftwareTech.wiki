@@ -20,6 +20,11 @@ docker images
 ```
 <img width="737" alt="스크린샷 2023-09-05 오후 6 38 53" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/8272d930-73f5-4df2-85fe-d07a59abfdc3">
 
+5-1. 현재 동작중인 docker 확인
+```
+docker ps -a
+```
+
 6. 기타 명령어
 <img width="544" alt="스크린샷 2023-09-05 오후 6 39 17" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/09b93e3b-8632-4589-82d0-8b99a0ee3c60">
 
