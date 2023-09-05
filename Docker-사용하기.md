@@ -8,10 +8,5 @@
 docker -run --help
 ```
 
-4. 필요한 image 를 docker hub 에서 가져오기 
-예시) onnxruntime cuda 가져오기
-```
-docker pull mcr.microsoft.com/azureml/onnxruntime:latest-cuda
-```
-
-5. docker container 실행
+4. onnxruntime 에서 dockerfile 을 통해서 빌드 및 컨테이너 생성
+: https://github.com/microsoft/onnxruntime/tree/main/dockerfiles#cudad
