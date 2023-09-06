@@ -38,6 +38,18 @@ docker ps -a
 docker exec -it onnx_int8_gpu bash   # bash 의 경우 COMMAND 값
 ```
 
+9. docker container 삭제
+```
+docker rm onnx_int8_gpu
+
+```
+
+10. ssh 파일 전송
+<img width="595" alt="스크린샷 2023-09-06 오후 3 10 04" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/571c1356-ca28-4687-ae3c-0ad11114e57a">
+
+11. docker 파일 전송
+<img width="742" alt="스크린샷 2023-09-06 오후 3 10 51" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/be62cd11-635c-4b0b-aa24-7597efb1d316">
+
 
 # 참고자료
 - https://fliedcat.tistory.com/111
