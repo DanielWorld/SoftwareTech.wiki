@@ -32,7 +32,7 @@ nvidia-smi
 
 7. docker container 생성 & 실행
 ```
-docker run -it --gpus '"device=0"' --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
+docker run -it --gpus all --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 ```
 <img width="874" alt="스크린샷 2023-09-06 오후 3 13 19" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/9bf500ce-8e63-4b0e-bb7d-9c8d6364d1c0">
 
