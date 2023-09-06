@@ -11,6 +11,7 @@ $ docker run --help
 4. DockerFile 을 이용해서 image 빌드하기
 ```
 $ git clone --recursive https://github.com/microsoft/onnxruntime
+$ cd onnxruntime
 $ git checkout rel-1.13.0
 
 # ~/onnxruntime/dockerfiles/README.md 를 보고 이하 명령어들 실행
