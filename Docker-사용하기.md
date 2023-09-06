@@ -19,6 +19,8 @@ $ docker pull mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 docker images 
 ```
 <img width="737" alt="스크린샷 2023-09-05 오후 6 38 53" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/8272d930-73f5-4df2-85fe-d07a59abfdc3">
+<img width="544" alt="스크린샷 2023-09-06 오후 3 41 36" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/39c5e093-274b-427b-9320-0231e5187d3d">
+
 
 6. 현재 동작 중 & 동작했던 docker 확인
 ```
