@@ -8,13 +8,13 @@
 $ docker run --help
 ```
 
-4. docker hub 에서 onnxruntime-cuda 확인
-: https://hub.docker.com/_/microsoft-azureml-onnxruntimefamily/
+4. DockerFile 을 이용해서 image 빌드하기
 ```
+$ git clone https://github.com/microsoft/onnxruntime
 $ docker pull mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 ```
 
-5. 다운받은 image 확인
+5. docker image 확인
 ```
 docker images 
 ```
@@ -32,7 +32,7 @@ nvidia-smi
 
 7. docker container 생성 & 실행
 ```
-docker run -it --gpus all --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
+docker run --gpus all -it --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 ```
 <img width="874" alt="스크린샷 2023-09-06 오후 3 13 19" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/9bf500ce-8e63-4b0e-bb7d-9c8d6364d1c0">
 
