@@ -1,9 +1,12 @@
 https://www.itsupportwale.com/blog/how-to-upgrade-to-python-3-8-on-ubuntu-18-04-lts/
 
 
-참고
+실행
 ```
-update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 1
+$ apt-get update
+$ apt list | grep python3.8.  # 설치가능한 python3.8.x 버전 확인
+$ apt-get install python3.8.x # 안될 경우 3.8
+$ update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 1
 ```
 
 에러 발생시
