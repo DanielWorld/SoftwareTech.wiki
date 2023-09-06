@@ -18,9 +18,9 @@ $ git checkout rel-1.13.0
 $ git submodule update --init
 $ cd dockerfiles
 $ docker build -t onnxruntime-cuda -f Dockerfile.cuda ..
-$ docker run --gpus all -it onnxruntime-cuda
+$ docker run --gpus all -it --name onnx_int8_gpu onnxruntime-cuda
 or
-nvidia-docker run -it onnxruntime-cuda
+nvidia-docker run -it --name onnx_int8_gpu onnxruntime-cuda
 ```
 
 5. docker image 확인
