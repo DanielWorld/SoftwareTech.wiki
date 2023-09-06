@@ -25,16 +25,14 @@ docker images
 docker ps -a
 ```
 
-6. 기타 명령어
-<img width="544" alt="스크린샷 2023-09-05 오후 6 39 17" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/09b93e3b-8632-4589-82d0-8b99a0ee3c60">
-
-7. docker container 생성 & 실행
+6. docker container 생성 & 실행
 ```
 docker run -it --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 ```
 
-
-<img width="1071" alt="스크린샷 2023-09-05 오후 6 40 09" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/8599861e-f505-4379-9eb1-82bd52a64ede">
+6.1 이전에 생성한 docker 사용할 시
+```
+```
 
 
 # 참고자료
