@@ -30,8 +30,12 @@ docker ps -a
 docker run -it --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
 ```
 
-8. 이전에 생성한 docker 사용할 시
+8. 이전에 생성한 docker container 사용할 시
 ```
+docker stop onnx_int8_gpu
+docker start onnx_int8_gpu
+docker ps -a
+docker exec -it onnx_int8_gpu bash   # bash 의 경우 COMMAND 값
 ```
 
 
