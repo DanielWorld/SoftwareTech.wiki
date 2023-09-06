@@ -36,19 +36,7 @@ $ docker images
 $ docker ps -a
 ```
 
-7. nvidia 그래픽 정보 확인
-```
-$ nvidia-smi
-```
-
-7. docker container 생성 & 실행
-```
-$ docker run --gpus all -it --name onnx_int8_gpu mcr.microsoft.com/azureml/onnxruntime:latest-cuda
-```
-<img width="874" alt="스크린샷 2023-09-06 오후 3 13 19" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/9bf500ce-8e63-4b0e-bb7d-9c8d6364d1c0">
-
-
-8. 이전에 생성한 docker container 사용할 시
+7. 이전에 생성한 docker container 사용할 시
 ```
 $ docker stop onnx_int8_gpu
 $ docker start onnx_int8_gpu
