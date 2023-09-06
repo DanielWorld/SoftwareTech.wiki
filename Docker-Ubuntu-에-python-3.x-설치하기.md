@@ -8,6 +8,10 @@ $ apt upgrade
 $ apt list | grep python3.x  # 설치가능한 python3.x 버전 확인
 $ apt install python3.x
 $ update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.x 1
+
+$ python3 -V
+$ apt install python3-pip
+$ python3 -m pip list
 ```
 
 uninstall
