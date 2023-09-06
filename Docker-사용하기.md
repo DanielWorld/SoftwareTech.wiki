@@ -8,18 +8,10 @@
 $ docker run --help
 ```
 
-4. DockerFile 을 이용해서 image 빌드하기
+4. docker image 다운받기 (Ubuntu 22.04.2 LTS CUDA Version: 12.2)
 ```
-$ git clone --recursive https://github.com/microsoft/onnxruntime
-$ cd onnxruntime
-
-# ~/onnxruntime/dockerfiles/README.md 를 보고 이하 명령어들 실행
-$ git submodule update --init
-$ cd dockerfiles
-$ docker build -t onnxruntime-cuda -f Dockerfile.cuda ..
-$ docker run --gpus all -it --name onnx_int8_gpu onnxruntime-cuda
-or
-nvidia-docker run -it --name onnx_int8_gpu onnxruntime-cuda
+$ docker pull nvidia/cuda:12.2.0-base-ubuntu22.04
+$ docker run --gpus all -it --name onnx_int8_gpu nvidia/cuda:12.2.0-base-ubuntu22.04
 ```
 
 5. docker image 확인
