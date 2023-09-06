@@ -1,5 +1,5 @@
 1. ssh 원격 접속
-- ssh `{ip_address}@username` 
+- ssh `username@{ip_address}` 
 
 2. docker 및 nvidia 관련 drive 설치 (이미 설치되어 있으면 x)
 
