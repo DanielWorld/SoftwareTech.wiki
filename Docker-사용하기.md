@@ -47,7 +47,6 @@ $ docker exec -it onnx_int8_gpu bash   # bash 의 경우 COMMAND 값
 9. docker container 삭제
 ```
 $ docker rm onnx_int8_gpu
-
 ```
 
 10. ssh 파일 전송
