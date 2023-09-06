@@ -16,6 +16,7 @@ $ git checkout rel-1.13.0
 
 # ~/onnxruntime/dockerfiles/README.md 를 보고 이하 명령어들 실행
 $ git submodule update --init
+$ cd dockerfiles
 $ docker build -t onnxruntime-cuda -f Dockerfile.cuda ..
 $ docker run --gpus all -it onnxruntime-cuda
 or
