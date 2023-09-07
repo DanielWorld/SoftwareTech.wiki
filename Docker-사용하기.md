@@ -33,7 +33,8 @@ $ docker ps -a
 ```
 7. docker container 생성 및 실행
 ```
-$ docker run -it --gpus all --name onnx_int8_gpu nvidia/cuda:12.2.0-base-ubuntu22.04
+$ docker run --gpus all --name onnx_int8_gpu -it nvidia/cuda:12.2.0-base-ubuntu22.04
+
 ```
 
 7. 이전에 생성한 docker container 사용할 시
