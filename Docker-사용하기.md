@@ -15,6 +15,9 @@ $ docker pull nvidia/cuda:12.2.0-base-ubuntu22.04
 
 5. 아니면 docker file 직접 생성한 후 build
 : [DockerFile 문법 설명](https://watch-n-learn.tistory.com/37#:~:text=Dockerfile%EC%9D%80%20%ED%85%8D%EC%8A%A4%ED%8A%B8%20%ED%98%95%EC%8B%9D%EC%9D%B4%EB%A9%B0,%EC%96%B4%EB%96%A4%20%EC%97%90%EB%94%94%ED%84%B0%EB%8F%84%20%EC%83%81%EA%B4%80%EC%97%86%EB%8B%A4.)
+```
+$ docker build -t onnx_int8_gpu -f Dockerfile.cuda .
+```
 
 5. docker image 확인
 ```
