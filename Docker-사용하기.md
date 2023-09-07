@@ -16,8 +16,30 @@ $ docker pull nvidia/cuda:12.2.0-base-ubuntu22.04
 5. 아니면 docker file 직접 생성한 후 build
 : [DockerFile 문법 설명](https://watch-n-learn.tistory.com/37#:~:text=Dockerfile%EC%9D%80%20%ED%85%8D%EC%8A%A4%ED%8A%B8%20%ED%98%95%EC%8B%9D%EC%9D%B4%EB%A9%B0,%EC%96%B4%EB%96%A4%20%EC%97%90%EB%94%94%ED%84%B0%EB%8F%84%20%EC%83%81%EA%B4%80%EC%97%86%EB%8B%A4.)
 ```
-$ docker build -t nvidia/cuda:12.2.0-base-ubuntu22.04 -f Dockerfile.cuda .
+$ docker build -t nvidia/cuda:12.2.0-base-ubuntu22.04 -f Dockerfile.cuda.dockerfile .
 ```
+<details>
+<summary>Docker file 예시</summary>
+
+```
+FROM nvidia/cuda:11.8.0-cudnn8-devel-ubuntu20.04
+
+# apt 업데이트
+RUN apt update -y && apt upgrade -y && apt-get update -y
+
+# python 설치
+RUN apt install -y python3.8 && update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 1 && apt install -y python3-pip
+
+# git 설치 && vim 설치
+RUN apt install -y git && apt install -y vim
+
+# onnxruntime 설치
+RUN pip install onnxruntime-gpu==1.15.1
+```
+
+</details>
+
+
 
 5. docker image 확인
 ```
