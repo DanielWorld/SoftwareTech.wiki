@@ -5,6 +5,12 @@ git submodule 로 관리하기
 
 
 추가)
+### How to clone with submodule
+```
+$ git clone --recursive https://github.com/username/repo.git
+```
+
+
 ### How to download submodule libraries
 
 In Command Line Tools
