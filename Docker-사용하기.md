@@ -11,7 +11,6 @@ $ docker run --help
 4. docker image 다운받기 (Ubuntu 22.04.2 LTS CUDA Version: 12.2)
 ```
 $ docker pull nvidia/cuda:12.2.0-base-ubuntu22.04
-$ docker run -it --name onnx_int8_gpu nvidia/cuda:12.2.0-base-ubuntu22.04
 ```
 
 5. 아니면 docker file 직접 생성한 후 build
@@ -28,6 +27,10 @@ $ docker images
 6. 현재 동작 중 & 동작했던 docker 확인
 ```
 $ docker ps -a
+```
+7. docker container 생성 및 실행
+```
+$ docker run -it --gpus all --name onnx_int8_gpu nvidia/cuda:12.2.0-base-ubuntu22.04
 ```
 
 7. 이전에 생성한 docker container 사용할 시
