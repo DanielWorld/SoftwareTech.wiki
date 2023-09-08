@@ -73,7 +73,7 @@ $ docker rm onnx_int8_gpu
 ```
 
 10. Docker container 로 image 만들기
-: https://yoo11052.tistory.com/144
+- https://yoo11052.tistory.com/144
 
 11. ssh 파일 전송
 <img width="595" alt="스크린샷 2023-09-06 오후 3 10 04" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/571c1356-ca28-4687-ae3c-0ad11114e57a">
