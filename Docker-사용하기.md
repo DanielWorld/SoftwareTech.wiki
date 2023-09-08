@@ -40,7 +40,6 @@ RUN pip install onnxruntime-gpu==1.15.1
 </details>
 
 
-
 5. docker image 확인
 ```
 $ docker images 
@@ -78,19 +77,18 @@ $ docker rm onnx_int8_gpu
 11. Docker image commit 하기
 - https://tttsss77.tistory.com/230
 
-11. ssh 파일 전송
+12. ssh 파일 전송
 <img width="595" alt="스크린샷 2023-09-06 오후 3 10 04" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/571c1356-ca28-4687-ae3c-0ad11114e57a">
 
-12. docker 파일 전송
+13. docker 파일 전송
 <img width="742" alt="스크린샷 2023-09-06 오후 3 10 51" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/be62cd11-635c-4b0b-aa24-7597efb1d316">
 
-13. ssh 파일 다운로드
+14. ssh 파일 다운로드
 ```
 $ scp 사용자명@서버주소:서버 file 경로  로컬저장경로
 $ scp -r 사용자명@서버주소:서버 directory 경로  로컬저장경로
 
 ```
-
 
 # 참고자료
 - https://fliedcat.tistory.com/111
