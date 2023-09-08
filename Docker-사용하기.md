@@ -78,6 +78,11 @@ $ docker rm onnx_int8_gpu
 11. docker 파일 전송
 <img width="742" alt="스크린샷 2023-09-06 오후 3 10 51" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/be62cd11-635c-4b0b-aa24-7597efb1d316">
 
+10. ssh 파일 다운로드
+```
+$ scp  사용자명@서버주소:서버파일경로  로컬저장경로
+```
+
 
 # 참고자료
 - https://fliedcat.tistory.com/111
