@@ -72,13 +72,16 @@ $ docker exec -it onnx_int8_gpu bash   # bash 의 경우 COMMAND 값
 $ docker rm onnx_int8_gpu
 ```
 
-10. ssh 파일 전송
+10. Docker container 로 image 만들기
+: https://yoo11052.tistory.com/144
+
+11. ssh 파일 전송
 <img width="595" alt="스크린샷 2023-09-06 오후 3 10 04" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/571c1356-ca28-4687-ae3c-0ad11114e57a">
 
-11. docker 파일 전송
+12. docker 파일 전송
 <img width="742" alt="스크린샷 2023-09-06 오후 3 10 51" src="https://github.com/DanielWorld/SoftwareTech/assets/9348174/be62cd11-635c-4b0b-aa24-7597efb1d316">
 
-10. ssh 파일 다운로드
+13. ssh 파일 다운로드
 ```
 $ scp 사용자명@서버주소:서버 file 경로  로컬저장경로
 $ scp -r 사용자명@서버주소:서버 directory 경로  로컬저장경로
