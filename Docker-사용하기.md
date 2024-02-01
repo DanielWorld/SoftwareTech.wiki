@@ -87,6 +87,7 @@ $ docker rm onnx_int8_gpu
 ```
 $ scp 사용자명@서버주소:서버 file 경로  로컬저장경로
 $ scp -r 사용자명@서버주소:서버 directory 경로  로컬저장경로
+$ scp -P 포트넘버 -o 추가옵션 사용자명@서버주소:서버 directory 경로  로컬저장경로 
 
 ```
 
