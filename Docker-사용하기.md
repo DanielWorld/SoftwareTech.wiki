@@ -56,6 +56,8 @@ $ docker ps -a
 ```
 $ docker run --gpus all --name onnx_int8_gpu -it nvidia/cuda:12.2.0-base-ubuntu22.04
 
+$ docker run --gpus all -it --rm -w /llama.cpp -v {source directory}:/llama.cpp {docker_image_name}
+
 ```
 
 7. 이전에 생성한 docker container 사용할 시
