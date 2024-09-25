@@ -41,6 +41,7 @@ RUN pip install onnxruntime-gpu==1.15.1
 
 <br>
 5-1. 백그라운드에서 실행방법
+
 ```
 1) docker build 실행 후, `ctrl + z` 실행 <br>
 2) `bg` 입력후 Enter <br><br><br>
